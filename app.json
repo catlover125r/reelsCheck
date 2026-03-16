@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "ReelCheck",
+    "slug": "reelcheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "reelcheck",
+    "ios": {
+      "bundleIdentifier": "com.lukepopler.reelcheck",
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.lukepopler.reelcheck"]
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ]
+  }
+}
